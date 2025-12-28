@@ -1,0 +1,5 @@
+{
+  "default_repo": "python/cpython",
+  "cache_ttl_seconds": 900,
+  "user_agent": "github-release-tracker/0.1"
+}

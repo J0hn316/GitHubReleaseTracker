@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Cache directory (runtime data)
+cache/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+
+# Logs (if you add them later)
+*.log
+
+# IDE settings
+.vscode/
+.idea/
